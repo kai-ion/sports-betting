@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-05",
+  "predictions": [
+    {
+      "home_team": "DET",
+      "away_team": "BOS",
+      "home_projected": 110.3,
+      "away_projected": 108.2,
+      "projected_spread": -2.1,
+      "projected_total": 218.5,
+      "home_win_prob": 62.8,
+      "away_win_prob": 37.2,
+      "home_record": "14-7",
+      "away_record": "14-8",
+      "home_conf": "Eastern",
+      "away_conf": "Eastern",
+      "home_l10": "6-4",
+      "away_l10": "4-6",
+      "home_streak": "W2",
+      "away_streak": "W2",
+      "home_home_record": "6-4",
+      "away_away_record": "7-6",
+      "home_reg_record": "14-7",
+      "away_reg_record": "14-8",
+      "home_playoff_record": "",
+      "away_playoff_record": "",
+      "market_odds": {
+        "spread": "BOS -5.5",
+        "over_under": 207.5,
+        "home_ml": "+181",
+        "away_ml": "-218",
+        "provider": "DraftKings"
+      }
+    },
+    {
+      "home_team": "POR",
+      "away_team": "MEM",
+      "home_projected": 115.8,
+      "away_projected": 112.9,
+      "projected_spread": -2.9,
+      "projected_total": 228.7,
+      "home_win_prob": 67.4,
+      "away_win_prob": 32.6,
+      "home_record": "15-7",
+      "away_record": "15-8",
+      "home_conf": "Western",
+      "away_conf": "Western",
+      "home_l10": "6-4",
+      "away_l10": "6-4",
+      "home_streak": "W1",
+      "away_streak": "L3",
+      "home_home_record": "7-3",
+      "away_away_record": "10-3",
+      "home_reg_record": "15-7",
+      "away_reg_record": "15-8",
+      "home_playoff_record": "",
+      "away_playoff_record": "",
+      "market_odds": {
+        "spread": "POR -4.5",
+        "over_under": 224.5,
+        "home_ml": "-180",
+        "away_ml": "+151",
+        "provider": "DraftKings"
+      }
+    }
+  ]
+}
