@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "predictions": [
+    {
+      "home_team": "BOS",
+      "away_team": "SA",
+      "home_projected": 111.5,
+      "away_projected": 110.6,
+      "projected_spread": -0.9,
+      "projected_total": 222.1,
+      "home_win_prob": 55.6,
+      "away_win_prob": 44.4,
+      "home_record": "16-8",
+      "away_record": "20-5",
+      "home_conf": "Eastern",
+      "away_conf": "Western",
+      "home_l10": "5-5",
+      "away_l10": "8-2",
+      "home_streak": "W4",
+      "away_streak": "W3",
+      "home_home_record": "7-2",
+      "away_away_record": "10-2",
+      "home_reg_record": "16-8",
+      "away_reg_record": "20-5",
+      "home_playoff_record": "",
+      "away_playoff_record": "",
+      "market_odds": {
+        "spread": "SA -1.5",
+        "over_under": 213.5,
+        "home_ml": "+110",
+        "away_ml": "-130",
+        "provider": "DraftKings"
+      }
+    }
+  ]
+}
